@@ -1,50 +1,91 @@
-<h1 align="center">Hi 👋, I'm Saad Abbasi</h1>
-<h3 align="center">A passionate Full Stack Web developer from Pakistan</h3>
+# Saad Abbasi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saad-abbasi&label=Profile%20views&color=0e75b6&style=flat" alt="saad-abbasi" /> </p>
+**CS Researcher (Session-Based Recommender Systems & Compact LLMs) · Tech Team Lead (6+ Years) · Computer Science Educator**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saad-abbasi" alt="saad-abbasi" /></a> </p>
+[![Email](https://img.shields.io/badge/Email-sabbasi782%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sabbasi782@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saadabbasi--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saadabbasi-dev/)
+[![Research Code](https://img.shields.io/badge/Featured%20Research-ETW--Item2Vec--SBRS-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Saad-Abbasi/ETW-Item2Vec-SBRS)
+[![Studio](https://img.shields.io/badge/Web%20Engineering-SoulWP-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://soulwp.com/)
 
-<p align="left"> <a href="https://twitter.com/saadabbasi_dev" target="blank"><img src="https://img.shields.io/twitter/follow/saadabbasi_dev?logo=twitter&style=for-the-badge" alt="saadabbasi_dev" /></a> </p>
+---
 
-- 🔭 I’m currently working on **Custom Wordpress Theme To Do Scaling and pattern printing on clothes**
+## Research Focus & 2027 PhD Interests
 
-- 🌱 I’m currently learning **WordPress Theme Development**
+I am an **M.Phil. Computer Science** researcher and software engineering team lead investigating **lightweight, privacy-preserving session-based recommender systems** and **compact LLM-enhanced cold-start recommendation**. I am actively seeking a **fully funded 2027 PhD position** in Recommender Systems, Information Retrieval, or Efficient ML Systems.
 
-- 👯 I’m looking to collaborate on **Recommender System, MEAN stack project, Wordpress Theme Development**
+- **User-ID-Free Session-Based Recommendation:** Designing anonymous, privacy-preserving next-item recommendation models that operate strictly on intra-session behavior without persistent user tracking.
+- **Micro-Behavior & Temporal Representation Learning:** Incorporating event-intent signals (`view`, `cart`, `purchase`) and exponential temporal decay directly into Skip-gram item embedding training and session aggregation.
+- **Compact LLM-Enhanced Cold-Start Recommendation:** Bridging lightweight collaborative session embeddings with compact semantic representations to address zero-click cold-start items under low-latency production constraints.
+- **Rigorous, Leak-Free Evaluation & Efficiency Trade-Offs:** Benchmarking accuracy, ranking quality, training compute, and parameter footprint under strict chronological splits against neural sequential (`GRU4Rec`, `SASRec`) and neighborhood baselines (`Session-Item-KNN`, `S-POP`).
 
-- 🤝 I’m looking for help with **Recommender Systems Enhancment**
+---
 
-- 📝 I regularly write articles on [web-fixer.com/blog](web-fixer.com/blog)
+## Featured Research: `ETW-Item2Vec`
 
-- 💬 Ask me about **Angular, Nodejs, PWA, WordPress, Mongodb**
+> **[Saad-Abbasi/ETW-Item2Vec-SBRS](https://github.com/Saad-Abbasi/ETW-Item2Vec-SBRS)** — *Event- and Time-Weighted Item Embeddings for Lightweight Session-Based E-Commerce Recommendation*
 
-- 📫 How to reach me **https://www.linkedin.com/in/saadabbasi-dev/**
+Evaluated on a strict, leak-free chronological split of the **REES46 Multi-Category E-Commerce** dataset (`85,003` train / `17,773` validation / `17,464` test sessions; `19,719` train-only item vocabulary; `user_id` strictly excluded):
 
-- ⚡ Fun fact **I am collaborative and animal lover**
+| Model | HW | HR@20 / Rec@20 | MRR@20 | NDCG@20 | Train Time (s) | Model Size (MB) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Session-Item-KNN` | CPU | 0.3639 | 0.1237 | 0.1769 | 3.7 | 19.52 |
+| `Item2Vec (Plain)` | CUDA | 0.5085 | 0.2803 | 0.3315 | 10.5 | 5.05 |
+| **`ETW-Item2Vec (Full)`** | **CUDA** | **0.5313** | **0.2747** | **0.3323** | **10.2** | **5.05** |
+| `GRU4Rec` | CUDA | 0.5223 | 0.2427 | 0.3051 | 43.9 | 10.28 |
+| `SASRec` | CUDA | 0.5389 | 0.2526 | 0.3165 | 111.2 | 10.45 |
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+- Outperforms **`GRU4Rec`** across every top-K ranking metric at **`4.3×` faster training** and **half the parameter footprint** (`5.05 MB` vs. `10.28 MB`).
+- Surpasses **`SASRec`** on **`MRR@20`** (`0.2747` vs. `0.2526`) and **`NDCG@20`** (`0.3323` vs. `0.3165`) at **`10.9×` lower training cost**.
+- Delivers a **`+40.2%` relative `MRR@20` gain** over plain `Item2Vec` on long e-commerce sessions (validated across 3 random seeds with paired *t*-tests and full ablations).
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/saadabbasi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="saadabbasi" height="30" width="40" /></a>
-<a href="https://twitter.com/saadabbasi_dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="saadabbasi_dev" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/saadabbasi-dev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/saadabbasi-dev/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/user:11812564" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="user:11812564" height="30" width="40" /></a>
-<!-- <a href="https://fb.com/saadabbasi.dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="saadabbasi.dev" height="30" width="40" /></a>
-<a href="https://instagram.com/saadabbasi.dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saadabbasi.dev" height="30" width="40" /></a> -->
-<a href="https://www.behance.net/saadabbasi_dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="saadabbasi_dev" height="30" width="40" /></a>
-<a href="https://medium.com/@saadabbasi-dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@saadabbasi-dev" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/saadabbasi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="saadabbasi" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## Education & Credentials
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saad-abbasi&show_icons=true&locale=en&layout=compact" alt="saad-abbasi" /></p>
+- **M.Phil. in Computer Science** — *University of Azad Jammu & Kashmir (UAJK)* *(HEC Pakistan Attested)*
+  - Thesis on anonymous, time-sensitive session-based recommendation for large-scale e-commerce (REES46).
+- **M.Sc. in Computer Science** — *University of Azad Jammu & Kashmir (UAJK)* *(HEC Pakistan Attested)*
+- **Bachelor of Education (B.Ed., 1.5-Year Program)** — *In Progress (Expected 2027)*
+- **Beginner Teachers Preparatory Programme (BTTP)** — *Beaconhouse School System* *(Passed with Distinction, May 2026)*
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saad-abbasi&show_icons=true&locale=en" alt="saad-abbasi" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saad-abbasi&" alt="saad-abbasi" /></p>
+## Software Engineering & Leadership (`6+ Years`)
+
+- **Tech Team Lead / Software Engineer** — *Techception, Islamabad* (`2022 – 2025`)
+  - Led engineering delivery across cloud-hosted web platforms (**AWS, GCP, GitHub, Agile**); recipient of the **2023 Annual Award**.
+- **Founder & Principal Architect** — *[SoulWP](https://soulwp.com/)*
+  - International WordPress, WooCommerce, and custom web engineering studio serving businesses and agencies across the UK, US, Australia, and Gulf.
+- **Team Lead** — *Web-Fixer, National Incubation Center (NIC), UAJK* (`2021 – 2022`)
+  - Guided **30+ businesses** and trained **40+ students**; awarded a **Certificate of Appreciation by MoITT (Government of Pakistan)**.
+- **Full Stack Web Developer** — *Juwa Web Design, Belgium (Remote)* (`2020 – 2021`)
+  - Engineered and deployed **70+ production websites** across WordPress and the MEAN stack.
+- **Networking Intern** — *University of Azad Jammu & Kashmir* (`2018 – 2019`)
+
+---
+
+## Teaching & Academic Experience
+
+- **Computer Science Teacher (Cambridge IGCSE & O Level)** — *Beaconhouse, Muzaffarabad* (`Aug 2025 – Present`)
+- **Instructor (Programming & Web Development)** — *IT Excellence Centre* (`Nov 2025 – Present`)
+- **Visiting Lecturer (CS & IT)** — *University of Azad Jammu & Kashmir, City Campus* (`2018 – 2020`) — Taught BS & MS C++, Web Technologies, and Database Management.
+- **Computer Teacher** — *Pentium Institute, Muzaffarabad* (`2016 – 2025`)
+
+---
+
+## Technical Stack
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Research & Machine Learning** | Python, PyTorch, NumPy, SciPy, Pandas, Scikit-learn, Jupyter / Google Colab (CUDA), Skip-gram / Item2Vec, RecSys Evaluation (`HR@K`, `MRR@K`, `NDCG@K`) |
+| **Full-Stack & Web Engineering** | Node.js, Express, PHP, WordPress / WooCommerce, Angular, TypeScript, JavaScript, HTML5, CSS3 / Sass, C++ |
+| **Cloud, Data & Tooling** | AWS, GCP, Git & GitHub, Linux, MySQL, MongoDB, SQL Server, REST APIs |
+
+---
+
+## Connect & Collaborate
+
+- **Research / PhD & Academic Inquiries:** [sabbasi782@gmail.com](mailto:sabbasi782@gmail.com)
+- **LinkedIn:** [linkedin.com/in/saadabbasi-dev](https://www.linkedin.com/in/saadabbasi-dev/)
+- **Reproducible Code:** [github.com/Saad-Abbasi/ETW-Item2Vec-SBRS](https://github.com/Saad-Abbasi/ETW-Item2Vec-SBRS)
+- **Engineering Studio:** [soulwp.com](https://soulwp.com/)
