@@ -1,3 +1,5 @@
+![Saad Abbasi — Session-Based Recommender Systems, Compact LLMs & Systems Engineering](assets/profile-banner.png)
+
 # Saad Abbasi
 
 **CS Researcher (Session-Based Recommender Systems & Compact LLMs) · Tech Team Lead (6+ Years) · Computer Science Educator**
